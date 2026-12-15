@@ -11,6 +11,7 @@ Hi, I'm Angelo. Here are some of the things I've made.
   <a href="https://github.com/notsonata/MacGacha-xxmi"><img src="assets/list/macgacha.svg" width="272" alt="MacGacha XXMI: Mod support for Star Rail and Zenless Zone Zero (Swift, C++ · fork of MacGacha)"></a>
   <a href="https://github.com/notsonata/macdust"><img src="assets/list/macdust.svg" width="272" alt="MacDust: Launcher for Brown Dust 2 on Apple silicon (Swift)"></a>
   <a href="https://github.com/notsonata/macsteamplus"><img src="assets/list/macsteam.svg" width="272" alt="macSteam+: Steam game unlocker for Apple silicon Macs (Swift, C · fork of macSteam)"></a>
+  <a href="https://github.com/notsonata/perry"><img src="assets/list/perry-wip.svg" width="272" alt="Perry: Shares a mouse and keyboard between computers (WIP · Rust · fork of Lan Mouse)"></a>
 </p>
 
 ### Personal projects
@@ -39,6 +40,5 @@ Hi, I'm Angelo. Here are some of the things I've made.
   <a href="https://github.com/notsonata/salin"><img src="assets/list/salin.svg" width="272" alt="Salin: Turns Tagalog and English recordings into notes (TypeScript, Python)"></a>
   <a href="https://github.com/notsonata/autocorrect"><img src="assets/list/autocorrect.svg" width="272" alt="Autocorrect: Typing correction for English, Filipino and Taglish (Swift)"></a>
   <a href="https://github.com/notsonata/Defi"><img src="assets/list/defi.svg" width="272" alt="Defi: Scrolling window manager for the Mac (Swift · fork of qeude/Defi)"></a>
-  <a href="https://github.com/notsonata/perry"><img src="assets/list/perry.svg" width="272" alt="Perry: Shares a mouse and keyboard between computers (Rust · fork of Lan Mouse)"></a>
   <a href="https://github.com/notsonata/specship"><img src="assets/list/specship.svg" width="272" alt="Specship: Plan with one AI model and build with another (TypeScript)"></a>
 </p>

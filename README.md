@@ -10,7 +10,6 @@ Hi, I'm Angelo. Here are some of the things I've made.
   <a href="https://github.com/notsonata/Backdrop"><img src="assets/list/backdrop.svg" width="272" alt="Backdrop: Live wallpapers for the desktop and lock screen (Swift)"></a>
   <a href="https://github.com/notsonata/MacGacha-xxmi"><img src="assets/list/macgacha.svg" width="272" alt="MacGacha XXMI: Mod support for Star Rail and Zenless Zone Zero (Swift, C++ · fork of MacGacha)"></a>
   <a href="https://github.com/notsonata/macdust"><img src="assets/list/macdust.svg" width="272" alt="MacDust: Launcher for Brown Dust 2 on Apple silicon (Swift)"></a>
-  <a href="https://github.com/notsonata/macsteamplus"><img src="assets/list/macsteam.svg" width="272" alt="macSteam+: Steam game unlocker for Apple silicon Macs (Swift, C · fork of macSteam)"></a>
   <a href="https://github.com/notsonata/perry"><img src="assets/list/perry-wip.svg" width="272" alt="Perry: Shares a mouse and keyboard between computers (WIP · Rust · fork of Lan Mouse)"></a>
 </p>
 

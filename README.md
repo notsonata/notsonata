@@ -98,9 +98,3 @@ These build on other people's open source work, with my own features and fixes a
     <td width="70%">A set of skills that helps AI agents design better interfaces</td>
   </tr>
 </table>
-
-<br>
-
-<p align="center">
-  <sub>Found a bug or have an idea? Open an issue on the project's page.</sub>
-</p>
